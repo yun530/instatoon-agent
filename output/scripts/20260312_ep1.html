@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>오늘 주식 왜 이래?? 네 마녀의 날 완전 정복</title>
+<style>
+  :root {
+    --accent: #4A90D9;
+    --bg: #f9f9fb;
+    --surface: #ffffff;
+    --border: #e5e7eb;
+    --text: #1a1a2e;
+    --muted: #6b7280;
+    --radius: 12px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.75;
+    padding: 24px 16px 60px;
+  }
+  .container { max-width: 780px; margin: 0 auto; }
+
+  /* Header */
+  .page-header {
+    background: var(--accent);
+    color: white;
+    border-radius: var(--radius);
+    padding: 28px 32px;
+    margin-bottom: 32px;
+  }
+  .page-header h1 { font-size: 1.5rem; font-weight: 700; margin-bottom: 6px; }
+  .page-header .meta { font-size: 0.85rem; opacity: 0.85; }
+
+  /* Cards */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 24px 28px;
+    margin-bottom: 20px;
+  }
+
+  /* Typography */
+  h1 { font-size: 1.6rem; margin: 28px 0 12px; color: var(--accent); }
+  h2 { font-size: 1.25rem; margin: 24px 0 10px; color: var(--text); border-left: 4px solid var(--accent); padding-left: 10px; }
+  h3 { font-size: 1.05rem; margin: 18px 0 8px; color: var(--accent); }
+  h4 { font-size: 0.95rem; margin: 14px 0 6px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+  p { margin-bottom: 10px; }
+  strong { color: var(--accent); }
+  code { background: #f0f4ff; color: #3730a3; padding: 2px 6px; border-radius: 4px; font-size: 0.88em; }
+  pre { background: #1e1e2e; color: #cdd6f4; padding: 16px; border-radius: 8px; overflow-x: auto; margin: 12px 0; }
+  pre code { background: none; color: inherit; padding: 0; }
+  hr { border: none; border-top: 1px solid var(--border); margin: 20px 0; }
+
+  /* Table */
+  table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 0.92rem; }
+  th { background: var(--accent); color: white; padding: 9px 12px; text-align: left; }
+  td { padding: 8px 12px; border-bottom: 1px solid var(--border); }
+  tr:last-child td { border-bottom: none; }
+  tr:nth-child(even) td { background: #f5f7ff; }
+
+  /* Lists */
+  ul, ol { padding-left: 20px; margin-bottom: 10px; }
+  li { margin-bottom: 5px; }
+  ul.checklist { list-style: none; padding-left: 0; }
+  ul.checklist li { display: flex; align-items: flex-start; gap: 8px; padding: 4px 0; }
+  ul.checklist input { margin-top: 4px; accent-color: var(--accent); width: 15px; height: 15px; flex-shrink: 0; }
+
+  /* Blockquote */
+  blockquote {
+    border-left: 4px solid var(--accent);
+    background: #f0f6ff;
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin: 12px 0;
+    color: #374151;
+    font-style: italic;
+  }
+
+  /* Callouts */
+  .callout {
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin: 14px 0;
+    font-size: 0.93rem;
+  }
+  .callout-note   { background: #eff6ff; border-left: 4px solid #3b82f6; }
+  .callout-tip    { background: #f0fdf4; border-left: 4px solid #22c55e; }
+  .callout-warning{ background: #fff7ed; border-left: 4px solid #f97316; }
+
+  /* Cut cards (script) */
+  .cut-card {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    margin-bottom: 16px;
+    overflow: hidden;
+  }
+  .cut-header {
+    background: var(--accent);
+    color: white;
+    padding: 8px 16px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .cut-body { padding: 16px 20px; }
+  .cut-body h4 { color: var(--muted); margin-top: 10px; }
+  .cut-body blockquote { font-size: 1rem; font-weight: 600; font-style: normal; }
+
+  /* Hashtags */
+  .hashtags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+  .hashtag {
+    background: #eff6ff;
+    color: var(--accent);
+    border: 1px solid #bfdbfe;
+    border-radius: 20px;
+    padding: 3px 12px;
+    font-size: 0.82rem;
+    font-weight: 600;
+  }
+
+  /* Emotion badge */
+  .emotion {
+    display: inline-block;
+    background: #fef9c3;
+    color: #92400e;
+    border-radius: 6px;
+    padding: 2px 8px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    margin-left: 6px;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="page-header">
+  <div class="meta">EP.1 · 20260312 · 인스타툰 스크립트</div>
+  <h1>오늘 주식 왜 이래?? 네 마녀의 날 완전 정복</h1>
+  <div class="meta">네 마녀의 날은 기업 문제가 아니라 파생상품 정산일! 알면 당황 안 한다.</div>
+</div>
+
+<div class="card">
+  <h2>타깃 독자</h2>
+  <p>주식 시작한 지 1~2년 이내의 사회초년생 초보 투자자</p>
+</div>
+
+<div class="card">
+  <h2>이모션 맵</h2>
+  <table>
+    <thead><tr><th>컷</th><th>감정</th><th>표현</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>[당황]</td><td>안경 삐뚤, 땀방울, 핸드폰 화면에 빨간 그래프</td></tr><tr><td>2</td><td>[흥분]</td><td>안경알 반짝, "어?!" 말풍선</td></tr><tr><td>3</td><td>[절망]</td><td>갈고리 눈, 머릿속에 물음표 폭발</td></tr><tr><td>4</td><td>[행복]</td><td>함박웃음, "배추!" 들고 설명하는 포즈</td></tr><tr><td>5</td><td>[행복]</td><td>아파트 미니어처 들고 씩 웃는 포즈</td></tr><tr><td>6</td><td>[흥분]</td><td>전광판 앞에서 눈 반짝</td></tr><tr><td>7</td><td>[당황]</td><td>엘리베이터 앞에서 인파에 치임</td></tr><tr><td>8</td><td>[결심]</td><td>주먹 불끈, 캘린더에 날짜 표시</td></tr><tr><td>9</td><td>[절망]</td><td>충동매매하다 울고 있는 모습 (경고 컷)</td></tr><tr><td>10</td><td>[결심]</td><td>차분하게 화면 보는 포즈, 불꽃 배경</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2>컷별 스크립트</h2>
+
+<div class="cut-card">
+  <div class="cut-header">
+    ✂️ CUT 1
+    <span class="emotion">당황</span>
+  </div>
+  <div class="cut-body">
+    <h4>장면 설명</h4>
+    <p>파란 안경이 아침에 핸드폰을 보다가 화들짝 놀람.<br>화면에 빨간 그래프가 롤러코스터처럼 요동침. [당황]</p>
+    <h4>대사 / 내레이션</h4>
+    <blockquote>"어?! 오늘 주식 왜 이래?? 😱"</blockquote>
+
+    <h4>연출 포인트</h4>
+    <ul><li>배경: 침대 위, 이불 반쯤 덮인 상태 (아침 느낌)</li><li>핸드폰 화면에 빨간 봉차트 크게 보이게</li><li>안경 삐뚤어지고 땀방울 3개</li></ul>
+  </div>
+</div>
+<div class="cut-card">
+  <div class="cut-header">
+    ✂️ CUT 2
+    <span class="emotion">흥분</span>
+  </div>
+  <div class="cut-body">
+    <h4>장면 설명</h4>
+    <p>파란 안경이 눈을 반짝이며 손가락 하나 들고 설명 예고. [흥분]</p>
+    <h4>대사 / 내레이션</h4>
+    <blockquote>"오늘이 바로 👉 네 마녀의 날이라구요!"</blockquote>
+
+    <h4>연출 포인트</h4>
+    <ul><li>말풍선 테두리 굵게 (강조)</li><li>배경에 달력과 마녀 실루엣 (귀엽게, 무섭지 않게)</li><li>안경알 별 반짝 효과</li></ul>
+  </div>
+</div>
+<div class="cut-card">
+  <div class="cut-header">
+    ✂️ CUT 3
+    <span class="emotion">절망</span>
+  </div>
+  <div class="cut-body">
+    <h4>장면 설명</h4>
+    <p>파란 안경이 머리 양쪽으로 물음표 잔뜩 터지며 혼란스러운 표정. [절망]</p>
+    <h4>대사 / 내레이션</h4>
+    <blockquote>"마녀가 주식을 왜 건드려요?? 🧙‍♀️"</blockquote>
+
+    <h4>연출 포인트</h4>
+    <ul><li>머릿속에 물음표, 느낌표, 마녀 아이콘 혼재</li><li>갈고리 눈, 입 'ㅁ'자로 벌어짐</li><li>배경 흰색, 심플하게</li></ul>
+  </div>
+</div>
+<div class="cut-card">
+  <div class="cut-header">
+    ✂️ CUT 4
+    <span class="emotion">행복</span>
+  </div>
+  <div class="cut-body">
+    <h4>장면 설명</h4>
+    <p>파란 안경이 배추를 들고 생글생글 웃으며 선물 거래 설명. [행복]</p>
+    <h4>대사 / 내레이션</h4>
+    <blockquote>"선물 = 미래 가격 미리 약속하는 계약! 🥬"</blockquote>
+<blockquote>"배추 농부처럼요."</blockquote>
+
+    <h4>연출 포인트</h4>
+    <ul><li>한쪽엔 농부(삽 들고), 한쪽엔 공장사장(넥타이)</li><li>두 사람 사이에 악수하는 손</li><li>말풍선 안에 "1,000원 확정!" 문구</li><li>파란 안경은 화면 귀퉁이에서 설명자 역할</li></ul>
+  </div>
+</div>
+<div class="cut-card">
+  <div class="cut-header">
+    ✂️ CUT 5
+    <span class="emotion">행복</span>
+  </div>
+  <div class="cut-body">
+    <h4>장면 설명</h4>
+    <p>파란 안경이 아파트 미니어처를 들고 옵션 설명. [행복]</p>
+    <h4>대사 / 내레이션</h4>
+    <blockquote>"옵션 = 살지 말지 나중에 결정할 권리! 🏠"</blockquote>
+<blockquote>"계약금만 내고 찜~"</blockquote>
+
+    <h4>연출 포인트</h4>
+    <ul><li>작은 아파트 모형을 손바닥에 올림</li><li>두 갈래 화살표: "집값 오르면 → 행사!" / "내리면 → 포기!"</li><li>파란색 강조선으로 "권리" 단어 박스 처리</li></ul>
+  </div>
+</div>
+<div class="cut-card">
+  <div class="cut-header">
+    ✂️ CUT 6
+    <span class="emotion">흥분</span>
+  </div>
+  <div class="cut-body">
+    <h4>장면 설명</h4>
+    <p>파란 안경이 전광판 앞에 서서 네 가지 파생상품 나열. [흥분]</p>
+    <h4>대사 / 내레이션</h4>
+    <blockquote>"이 4가지 만기일이 딱 겹치는 날! 📅"</blockquote>
+<blockquote>"(전광판에 4개 항목 표시)"</blockquote>
+
+    <h4>연출 포인트</h4>
+    <ul><li>전광판에 4개 항목 리스트 (체크 아이콘)</li><li>"SAME DAY" 텍스트 붉은 원으로 강조</li><li>안경알 반짝, 설레는 표정</li></ul>
+  </div>
+</div>
+<div class="cut-card">
+  <div class="cut-header">
+    ✂️ CUT 7
+    <span class="emotion">당황</span>
+  </div>
+  <div class="cut-body">
+    <h4>장면 설명</h4>
+    <p>파란 안경이 좁은 엘리베이터에 사람들에 치여 납작해짐. [당황]</p>
+    <h4>대사 / 내레이션</h4>
+    <blockquote>"수조 원이 한꺼번에 정산되니까요... 😵"</blockquote>
+<blockquote>"엘리베이터에 모든 층이 동시에 탑승!"</blockquote>
+
+    <h4>연출 포인트</h4>
+    <ul><li>엘리베이터 문 밖에 사람들이 빼곡</li><li>파란 안경이 납작하게 눌린 코믹 표현</li><li>배경에 "外국인 기관 BIG MONEY" 텍스트</li></ul>
+  </div>
+</div>
+<div class="cut-card">
+  <div class="cut-header">
+    ✂️ CUT 8
+    <span class="emotion">결심</span>
+  </div>
+  <div class="cut-body">
+    <h4>장면 설명</h4>
+    <p>파란 안경이 달력을 들고 한국·미국 날짜 안내. [결심]</p>
+    <h4>대사 / 내레이션</h4>
+    <blockquote>"🇰🇷 3·6·9·12월 두 번째 목요일"</blockquote>
+<blockquote>"🇺🇸 세 번째 금요일 — 서로 다른 이벤트!"</blockquote>
+
+    <h4>연출 포인트</h4>
+    <ul><li>달력에 날짜 동그라미 (빨간색)</li><li>한국 태극기 & 미국 성조기 이모지</li><li>"예측 불가 ❌" 말풍선</li></ul>
+  </div>
+</div>
+<div class="cut-card">
+  <div class="cut-header">
+    ✂️ CUT 9
+    <span class="emotion">절망</span>
+  </div>
+  <div class="cut-body">
+    <h4>장면 설명</h4>
+    <p>파란 안경이 충동 매매하다 머리 잡고 우는 경고 컷. [절망]</p>
+    <h4>대사 / 내레이션</h4>
+    <blockquote>"패닉셀 금지! 기업은 멀쩡해요 🚫"</blockquote>
+<blockquote>"변동성은 일시적, 펀더멘털은 그대로!"</blockquote>
+
+    <h4>연출 포인트</h4>
+    <ul><li>X표 빨간 원으로 "충동매매" 위에 크게 표시</li><li>파란 안경 머리에 김 모락모락</li><li>배경 붉은 계열 (경고 느낌)</li></ul>
+  </div>
+</div>
+<div class="cut-card">
+  <div class="cut-header">
+    ✂️ CUT 10
+    <span class="emotion">결심</span>
+  </div>
+  <div class="cut-body">
+    <h4>장면 설명</h4>
+    <p>파란 안경이 차분하게 모니터 보며 메모하는 결심 포즈. [결심]</p>
+    <h4>대사 / 내레이션</h4>
+    <blockquote>"✅ 지켜보기 → 우량주 뚝 ↓ → 소액 분할매수"</blockquote>
+<blockquote>"아는 만큼 안 흔들려요! 💪"</blockquote>
+
+    <h4>연출 포인트</h4>
+    <ul><li>불꽃 배경 (결심 감정)</li><li>노트에 "분할매수 전략" 적혀있는 클로즈업</li><li>안경 빛나게, 자신감 넘치는 포즈</li><li>마지막에 "다음 편도 기대해 주세요 👋" 사인</li></ul>
+  </div>
+</div>
+
+<div class="card">
+  <h2>추천 해시태그</h2>
+  <div class="hashtags"><span class="hashtag">#네마녀의날</span><span class="hashtag">#쿼드러플위칭데이</span><span class="hashtag">#주식초보</span><span class="hashtag">#재테크</span><span class="hashtag">#파생상품</span><span class="hashtag">#선물옵션</span><span class="hashtag">#주식공부</span><span class="hashtag">#사회초년생재테크</span><span class="hashtag">#인스타툰</span><span class="hashtag">#파란안경</span></div>
+</div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>한국 주식, 지금 들어가도 될까요? 🇰🇷</title>
+<style>
+  :root {
+    --accent: #4A90D9;
+    --bg: #f9f9fb;
+    --surface: #ffffff;
+    --border: #e5e7eb;
+    --text: #1a1a2e;
+    --muted: #6b7280;
+    --radius: 12px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.75;
+    padding: 24px 16px 60px;
+  }
+  .container { max-width: 780px; margin: 0 auto; }
+
+  .page-header {
+    background: var(--accent);
+    color: white;
+    border-radius: var(--radius);
+    padding: 28px 32px;
+    margin-bottom: 32px;
+  }
+  .page-header h1 { font-size: 1.5rem; font-weight: 700; margin-bottom: 6px; }
+  .page-header .meta { font-size: 0.85rem; opacity: 0.85; }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 24px 28px;
+    margin-bottom: 20px;
+  }
+
+  h2 { font-size: 1.25rem; margin: 24px 0 10px; color: var(--text); border-left: 4px solid var(--accent); padding-left: 10px; }
+  h4 { font-size: 0.85rem; margin: 14px 0 6px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+  p { margin-bottom: 10px; }
+  strong { color: var(--accent); }
+
+  table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 0.92rem; }
+  th { background: var(--accent); color: white; padding: 9px 12px; text-align: left; }
+  td { padding: 8px 12px; border-bottom: 1px solid var(--border); }
+  tr:last-child td { border-bottom: none; }
+  tr:nth-child(even) td { background: #f5f7ff; }
+
+  ul { padding-left: 20px; margin-bottom: 10px; }
+  li { margin-bottom: 5px; }
+
+  blockquote {
+    border-left: 4px solid var(--accent);
+    background: #f0f6ff;
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin: 10px 0;
+    font-weight: 600;
+    font-size: 1rem;
+  }
+
+  .cut-card {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    margin-bottom: 16px;
+    overflow: hidden;
+  }
+  .cut-header {
+    background: var(--accent);
+    color: white;
+    padding: 8px 16px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .cut-body { padding: 16px 20px; }
+  .cut-body h4 { color: var(--muted); margin-top: 10px; }
+
+  .emotion {
+    display: inline-block;
+    background: #fef9c3;
+    color: #92400e;
+    border-radius: 6px;
+    padding: 2px 8px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    margin-left: 6px;
+  }
+
+  .hashtags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+  .hashtag {
+    background: #eff6ff;
+    color: var(--accent);
+    border: 1px solid #bfdbfe;
+    border-radius: 20px;
+    padding: 3px 12px;
+    font-size: 0.82rem;
+    font-weight: 600;
+  }
+
+  .badge-reach {
+    display: inline-block;
+    background: #dcfce7;
+    color: #166534;
+    border-radius: 6px;
+    padding: 2px 8px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    margin-left: 8px;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="page-header">
+  <div class="meta">EP.2 · 20260313 · 인스타툰 스크립트</div>
+  <h1>한국 주식, 지금 들어가도 될까요? 🇰🇷</h1>
+  <div class="meta">폭락의 이유를 알면 공포가 아니라 기회로 보인다. 단, 분할매수로.</div>
+</div>
+
+<div class="card">
+  <h2>타깃 독자</h2>
+  <p>"나도 한국 주식 사야 하나?" 고민 중인 20-30대 초보~중수 투자자</p>
+</div>
+
+<div class="card">
+  <h2>이모션 맵</h2>
+  <table>
+    <thead><tr><th>컷</th><th>감정</th><th>표현</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>[흥분]</td><td>안경알 반짝, 뉴스 보며 눈 커짐</td></tr>
+      <tr><td>2</td><td>[절망]</td><td>갈고리 눈, 그래프 쭉 내려가는 화면 앞</td></tr>
+      <tr><td>3</td><td>[당황]</td><td>안경 삐뚤, 땀방울, "서킷브레이커??"</td></tr>
+      <tr><td>4</td><td>[흥분]</td><td>손가락 하나 들고 "범인 찾았다!" 표정</td></tr>
+      <tr><td>5</td><td>[당황]</td><td>외국인이 거대하게, 개미는 작게 대비</td></tr>
+      <tr><td>6</td><td>[흥분]</td><td>돋보기로 숫자 들여다보는 포즈</td></tr>
+      <tr><td>7</td><td>[결심]</td><td>주먹 불끈, 작은 바구니에 조금씩 담는 포즈</td></tr>
+      <tr><td>8</td><td>[행복]</td><td>체크리스트 완성 포즈</td></tr>
+      <tr><td>9</td><td>[당황]</td><td>"그래서 지금 사야 해요?" 말풍선에 땀방울</td></tr>
+      <tr><td>10</td><td>[결심]</td><td>차분하게 앉아서 메모하는 포즈, 불꽃 배경</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2>컷별 스크립트</h2>
+
+<div class="cut-card">
+  <div class="cut-header">✂️ CUT 1 <span class="emotion">흥분</span></div>
+  <div class="cut-body">
+    <h4>장면 설명</h4>
+    <p>파란 안경이 핸드폰으로 코스피 뉴스를 보며 눈이 반짝거림. 화면에 "+50%" 그래프가 우상향으로 솟구쳐 있음.</p>
+    <h4>대사 / 내레이션</h4>
+    <blockquote>"1월~2월 코스피 +50%... 😳<br>나도 들어갈까?!"</blockquote>
+    <h4>연출 포인트</h4>
+    <ul>
+      <li>핸드폰 화면에 쭉 올라가는 초록 그래프</li>
+      <li>파란 안경 눈 크게, 안경알 반짝</li>
+      <li>배경: 평범한 카페 or 회사 책상 (공감 극대화)</li>
+    </ul>
+  </div>
+</div>
+
+<div class="cut-card">
+  <div class="cut-header">✂️ CUT 2 <span class="emotion">절망</span></div>
+  <div class="cut-body">
+    <h4>장면 설명</h4>
+    <p>고민하던 파란 안경, 다음 날 핸드폰을 보다 충격받음. 화면에 빨간 그래프가 절벽처럼 수직 낙하.</p>
+    <h4>대사 / 내레이션</h4>
+    <blockquote>"...그 다음날 -12% 😱<br>(하루 만에)"</blockquote>
+    <h4>연출 포인트</h4>
+    <ul>
+      <li>그래프 수직 낙하 = 절벽 모양으로 과장</li>
+      <li>파란 안경 갈고리 눈, 입 'ㅇ'자</li>
+      <li>"3월 4일" 날짜 텍스트 작게 삽입 (사실성)</li>
+    </ul>
+  </div>
+</div>
+
+<div class="cut-card">
+  <div class="cut-header">✂️ CUT 3 <span class="emotion">당황</span></div>
+  <div class="cut-body">
+    <h4>장면 설명</h4>
+    <p>뉴스에서 "서킷브레이커 발동"이라는 문구를 보고 파란 안경 패닉.</p>
+    <h4>대사 / 내레이션</h4>
+    <blockquote>"서킷브레이커 발동?! 🚨<br>거래가... 강제로 멈춰요?"</blockquote>
+    <h4>연출 포인트</h4>
+    <ul>
+      <li>뉴스 자막 형태로 "서킷브레이커 발동" 텍스트 크게</li>
+      <li>파란 안경 안경 삐뚤, 땀 3방울</li>
+      <li>배경에 빨간 경고등 이미지</li>
+    </ul>
+  </div>
+</div>
+
+<div class="cut-card">
+  <div class="cut-header">✂️ CUT 4 <span class="emotion">흥분</span></div>
+  <div class="cut-body">
+    <h4>장면 설명</h4>
+    <p>파란 안경이 돋보기를 들고 "범인을 찾았다!" 탐정 포즈.</p>
+    <h4>대사 / 내레이션</h4>
+    <blockquote>"근데 범인이 한국 경제가 아니었어요 👀<br>미국 CME 증거금 제도 변경!"</blockquote>
+    <h4>연출 포인트</h4>
+    <ul>
+      <li>탐정 코트 + 돋보기 (귀엽게)</li>
+      <li>화살표로 미국 → 한국 방향</li>
+      <li>"CME" 텍스트 위에 물음표 → 느낌표 변환 연출</li>
+    </ul>
+  </div>
+</div>
+
+<div class="cut-card">
+  <div class="cut-header">✂️ CUT 5 <span class="emotion">당황</span></div>
+  <div class="cut-body">
+    <h4>장면 설명</h4>
+    <p>거대한 외국인 투자자(양복, 서류가방)가 한국 주식을 대량으로 팔고, 작은 파란 안경(=개미)이 두 팔 벌려 받아내고 있음.</p>
+    <h4>대사 / 내레이션</h4>
+    <blockquote>"외국인 -3조 팔고 나갔는데...<br>개인이 +4조 사들였어요 😤"</blockquote>
+    <h4>연출 포인트</h4>
+    <ul>
+      <li>크기 대비 확실하게 (외국인 거대, 개미 작게)</li>
+      <li>파란 안경 표정: 힘들지만 버티는 표정</li>
+      <li>"개미의 역습" 텍스트 작게 삽입 (밈 요소)</li>
+    </ul>
+  </div>
+</div>
+
+<div class="cut-card">
+  <div class="cut-header">✂️ CUT 6 <span class="emotion">흥분</span></div>
+  <div class="cut-body">
+    <h4>장면 설명</h4>
+    <p>파란 안경이 돋보기로 숫자를 들여다보며 눈이 반짝. 화면에 "PBR 0.9배 / PER 8.06배" 수치 강조.</p>
+    <h4>대사 / 내레이션</h4>
+    <blockquote>"저점 PER 8.06배 = 2008년 금융위기 수준 💡<br>그만큼 싸다는 뜻이에요"</blockquote>
+    <h4>연출 포인트</h4>
+    <ul>
+      <li>숫자 크게, 아래에 "역사적 저평가 구간" 텍스트</li>
+      <li>파란 안경 눈 반짝 + "오?" 말풍선</li>
+      <li>2008년 vs 2026년 간단 비교 도표 (2칸)</li>
+    </ul>
+  </div>
+</div>
+
+<div class="cut-card">
+  <div class="cut-header">✂️ CUT 7 <span class="emotion">결심</span></div>
+  <div class="cut-body">
+    <h4>장면 설명</h4>
+    <p>파란 안경이 작은 바구니에 주식을 조금씩 나눠서 담는 포즈. 바구니 3개가 나란히: "이번 달 / 다음 달 / 그 다음 달"</p>
+    <h4>대사 / 내레이션</h4>
+    <blockquote>"전부 한 번에 넣으면 안 돼요 ❌<br>분할매수로 리스크 나누기!"</blockquote>
+    <h4>연출 포인트</h4>
+    <ul>
+      <li>바구니 3개에 각각 날짜 스티커</li>
+      <li>파란 안경 주먹 불끈, 결의에 찬 표정</li>
+      <li>한 번에 넣는 건 X 표시로 강조</li>
+    </ul>
+  </div>
+</div>
+
+<div class="cut-card">
+  <div class="cut-header">✂️ CUT 8 <span class="emotion">행복</span> <span class="badge-reach">💾 저장 유도</span></div>
+  <div class="cut-body">
+    <h4>장면 설명</h4>
+    <p>파란 안경이 체크리스트를 들고 환하게 웃음.</p>
+    <h4>대사 / 내레이션</h4>
+    <blockquote>"오늘의 핵심 정리 ✅<br>① 폭락 원인 = 외국인 증거금 이슈<br>② 개인 4조 순매수로 버팀<br>③ PER 8배대 = 역사적 저평가"</blockquote>
+    <h4>연출 포인트</h4>
+    <ul>
+      <li>노트 or 칠판 형태로 3줄 정리</li>
+      <li>파란 안경 옆에서 "이거 저장해요!" 손가락 포인트</li>
+      <li>정보 밀도 최고 — 저장 유도 핵심 컷</li>
+    </ul>
+  </div>
+</div>
+
+<div class="cut-card">
+  <div class="cut-header">✂️ CUT 9 <span class="emotion">당황</span> <span class="badge-reach">💬 댓글 유도</span></div>
+  <div class="cut-body">
+    <h4>장면 설명</h4>
+    <p>파란 안경이 독자를 향해 직접 말을 거는 포즈. 말풍선에 "그래서 지금 사야 해요?"</p>
+    <h4>대사 / 내레이션</h4>
+    <blockquote>"그래서 지금 들어가도 될까요? 🤔<br>...여러분은 어떻게 하셨나요?"</blockquote>
+    <h4>연출 포인트</h4>
+    <ul>
+      <li>파란 안경이 화면 밖을 직접 바라보는 구도</li>
+      <li>말풍선 두 개: 파란 안경 질문 + 독자 향한 질문</li>
+      <li>"나는 샀다 / 안 샀다" 댓글 자연스럽게 유도</li>
+    </ul>
+  </div>
+</div>
+
+<div class="cut-card">
+  <div class="cut-header">✂️ CUT 10 <span class="emotion">결심</span></div>
+  <div class="cut-body">
+    <h4>장면 설명</h4>
+    <p>파란 안경이 노트에 메모하며 차분하게 앉아있는 결심 포즈. 불꽃 배경.</p>
+    <h4>대사 / 내레이션</h4>
+    <blockquote>"공포는 지나갔을 수도, 아직일 수도 있어요.<br>아는 만큼 덜 흔들려요 💪"</blockquote>
+    <h4>연출 포인트</h4>
+    <ul>
+      <li>불꽃 배경 (결심 감정)</li>
+      <li>노트에 "분할매수 / 장기보유" 메모 클로즈업</li>
+      <li>마지막 한 줄: "다음 편도 기대해 주세요 👋"</li>
+    </ul>
+  </div>
+</div>
+
+<div class="card">
+  <h2>추천 해시태그</h2>
+  <div class="hashtags">
+    <span class="hashtag">#코스피</span>
+    <span class="hashtag">#한국주식</span>
+    <span class="hashtag">#주식폭락</span>
+    <span class="hashtag">#서킷브레이커</span>
+    <span class="hashtag">#코리아디스카운트</span>
+    <span class="hashtag">#재테크</span>
+    <span class="hashtag">#주식초보</span>
+    <span class="hashtag">#분할매수</span>
+    <span class="hashtag">#사회초년생재테크</span>
+    <span class="hashtag">#인스타툰</span>
+  </div>
+</div>
+
+</div>
+</body>
+</html>

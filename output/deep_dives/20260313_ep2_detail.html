@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>📉 [심화 학습] 한국 주식, 지금 들어가도 될까요?</title>
+<style>
+  :root {
+    --accent: #5B5EA6;
+    --bg: #f9f9fb;
+    --surface: #ffffff;
+    --border: #e5e7eb;
+    --text: #1a1a2e;
+    --muted: #6b7280;
+    --radius: 12px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.75;
+    padding: 24px 16px 60px;
+  }
+  .container { max-width: 780px; margin: 0 auto; }
+
+  .page-header {
+    background: var(--accent);
+    color: white;
+    border-radius: var(--radius);
+    padding: 28px 32px;
+    margin-bottom: 32px;
+  }
+  .page-header h1 { font-size: 1.5rem; font-weight: 700; margin-bottom: 6px; }
+  .page-header .meta { font-size: 0.85rem; opacity: 0.85; }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 24px 28px;
+    margin-bottom: 20px;
+  }
+
+  h2 { font-size: 1.25rem; margin: 28px 0 12px; color: var(--text); border-left: 4px solid var(--accent); padding-left: 10px; }
+  h3 { font-size: 1.05rem; margin: 18px 0 8px; color: var(--accent); }
+  p { margin-bottom: 10px; }
+  strong { color: var(--accent); }
+
+  table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 0.92rem; }
+  th { background: var(--accent); color: white; padding: 9px 12px; text-align: left; }
+  td { padding: 8px 12px; border-bottom: 1px solid var(--border); }
+  tr:last-child td { border-bottom: none; }
+  tr:nth-child(even) td { background: #f5f7ff; }
+
+  ul, ol { padding-left: 20px; margin-bottom: 10px; }
+  li { margin-bottom: 5px; }
+
+  ul.checklist { list-style: none; padding-left: 0; }
+  ul.checklist li { display: flex; align-items: flex-start; gap: 8px; padding: 4px 0; }
+  ul.checklist input { margin-top: 4px; accent-color: var(--accent); width: 15px; height: 15px; flex-shrink: 0; }
+
+  blockquote {
+    border-left: 4px solid var(--accent);
+    background: #f0f4ff;
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin: 12px 0;
+    color: #374151;
+  }
+
+  .callout { border-radius: 8px; padding: 14px 16px; margin: 14px 0; font-size: 0.93rem; }
+  .callout-note    { background: #eff6ff; border-left: 4px solid #3b82f6; }
+  .callout-tip     { background: #f0fdf4; border-left: 4px solid #22c55e; }
+  .callout-warning { background: #fff7ed; border-left: 4px solid #f97316; }
+
+  .highlight {
+    background: #fef9c3;
+    border-radius: 4px;
+    padding: 1px 5px;
+    font-weight: 700;
+    color: #78350f;
+  }
+
+  .footer-cta {
+    background: var(--accent);
+    color: white;
+    border-radius: var(--radius);
+    padding: 20px 28px;
+    margin-top: 32px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 1rem;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="page-header">
+  <div class="meta">EP.2 · 20260313 · DM Deep Dive</div>
+  <h1>📉 한국 주식, 지금 들어가도 될까요?</h1>
+  <div class="meta">2개월 +50% → 하루 -12%. 숫자로 읽으면 공포 대신 기회가 보인다.</div>
+</div>
+
+<div class="callout callout-note">
+  <strong>📌 핵심 요약</strong><br>
+  폭락의 원인은 한국 경제 문제가 아니라 미국 CME 증거금 제도 변경이었다. 개인 투자자가 4조를 사들이며 버텼고, 저점 PER 8.06배는 역사적 저평가 구간이다. 분할매수로 접근하면 리스크를 줄일 수 있다. 😊
+</div>
+
+<h2>1️⃣ 무슨 일이 있었나요? (사실 정리)</h2>
+<div class="card">
+  <p>2026년 1~2월, 코스피는 <strong>2개월 만에 +50%</strong> 급등했어요. 전 세계 주요 지수 중 상승률 1위였죠.</p>
+  <p>그런데 3월 4일, 단 하루 만에 <strong>장중 -12%</strong> 빠졌어요. 3월 9일엔 <strong>서킷브레이커</strong>까지 발동됐어요.</p>
+
+  <div class="callout callout-tip">
+    <strong>💡 서킷브레이커란?</strong><br>
+    주가가 너무 빠르게 떨어질 때 시장을 잠시 강제로 멈추는 제도예요. 일종의 '긴급 브레이크'예요.
+  </div>
+
+  <table>
+    <thead><tr><th>날짜</th><th>사건</th></tr></thead>
+    <tbody>
+      <tr><td>1~2월</td><td>코스피 <span class="highlight">+50%</span> 급등 (전 세계 1위)</td></tr>
+      <tr><td>3월 4일</td><td>장중 <span class="highlight">-12%</span> 폭락, 5,000선 붕괴 위기</td></tr>
+      <tr><td>3월 9일</td><td>유가 $100 돌파 → 서킷브레이커 발동, <span class="highlight">-8%</span></td></tr>
+      <tr><td>3월 11일</td><td><span class="highlight">+5.35%</span> 반등, 5,500 회복</td></tr>
+      <tr><td>3월 12일</td><td>+1.4% 추가 상승, <span class="highlight">5,609</span> 마감</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2>2️⃣ 왜 폭락했을까요? (진짜 범인)</h2>
+<div class="card">
+  <p>많은 분들이 "한국 경제가 나쁜 거 아니야?"라고 생각하셨을 텐데요, 주된 원인은 <strong>미국발 제도 변경</strong>이었어요.</p>
+
+  <h3>범인 ① CME 증거금 제도 변경</h3>
+  <p>미국 선물 거래소(CME)가 2026년 1월부터 증거금 계산 방식을 바꿨어요. 금·은 가격이 오르면서 글로벌 펀드들이 내야 할 증거금이 갑자기 확 늘어난 거예요.</p>
+  <ul>
+    <li>현금이 부족해진 펀드들은 가장 많이 올랐던 자산부터 팔아야 했어요.</li>
+    <li>그게 바로 2개월간 50% 오른 <strong>한국 주식</strong>이었어요.</li>
+  </ul>
+  <blockquote>"한국이 문제라서 판 게 아니라, 현금 마련하려고 팔았어요."</blockquote>
+
+  <h3>범인 ② 유가 충격</h3>
+  <p>3월 9일엔 중동 사태로 국제유가가 배럴당 <strong>$100</strong>을 돌파하면서 2차 충격이 왔어요. 인플레이션 우려가 커지자 투자 심리가 얼어붙었죠.</p>
+</div>
+
+<h2>3️⃣ 개미는 어떻게 했을까요?</h2>
+<div class="card">
+  <p>외국인이 팔고 나갈 때, 국내 개인 투자자(개미)들이 <strong>4조 4,890억 원어치</strong>를 순매수했어요.</p>
+  <table>
+    <thead><tr><th>투자자</th><th>방향</th><th>금액</th></tr></thead>
+    <tbody>
+      <tr><td>외국인</td><td>순매도</td><td>-3조 2,831억 원</td></tr>
+      <tr><td>기관</td><td>순매도</td><td>-1조 2,059억 원</td></tr>
+      <tr><td><strong>개인</strong></td><td><strong>순매수</strong></td><td><span class="highlight">+4조 4,890억 원</span></td></tr>
+    </tbody>
+  </table>
+  <ul>
+    <li>외국인이 던진 물량을 개인이 다 받아냈어요.</li>
+    <li>이 덕분에 5,000선이 무너지지 않았어요.</li>
+  </ul>
+</div>
+
+<h2>4️⃣ 지금 한국 주식은 싼 건가요?</h2>
+<div class="card">
+  <p>폭락 직후 저점 <strong>5,059포인트</strong> 기준으로:</p>
+  <ul>
+    <li><strong>PER(주가수익비율)</strong>: <span class="highlight">8.06배</span></li>
+    <li><strong>PBR(주가순자산비율)</strong>: <span class="highlight">0.9배대</span></li>
+  </ul>
+  <p>PER 8배는 <strong>2008년 금융위기 이후 가장 강력한 밸류에이션 지지 구간</strong>이에요. 쉽게 말하면, "역사적으로 이 가격에선 많이 올랐다"는 뜻이에요.</p>
+
+  <div class="callout callout-warning">
+    <strong>⚠️ 주의사항</strong><br>
+    싸다고 해서 무조건 오르는 건 아니에요. 저평가가 해소되려면 기업 이익 개선, 외국인 귀환, 지정학적 리스크 완화 등 조건이 필요해요.
+  </div>
+</div>
+
+<h2>5️⃣ 그래서 지금 어떻게 해야 할까요?</h2>
+<div class="card">
+  <p>증권가에서 제시한 코스피 주간 밴드: <strong>5,400~6,000선</strong></p>
+
+  <h3>지금 당장 실행할 수 있는 체크리스트 ✅</h3>
+  <ul class="checklist">
+    <li><input type="checkbox"> 전체 투자 자금의 <strong>10~20%만</strong> 국내 주식으로 배분 검토</li>
+    <li><input type="checkbox"> 한 번에 다 넣지 말고 <strong>3회 이상 분할매수</strong> 계획 세우기</li>
+    <li><input type="checkbox"> 유가 동향, 외국인 수급 데이터 <strong>주 1회</strong> 확인</li>
+    <li><input type="checkbox"> 관심 업종 체크: 반도체 · 방산 · 조선 · 자동차</li>
+  </ul>
+
+  <blockquote>공포 속에 기회가 있을 수 있어요. 단, 몰빵 금지. 분할이 답이에요. 💪</blockquote>
+
+  <div class="callout callout-warning">
+    <strong>⚠️ 투자 유의사항</strong><br>
+    이 글은 정보 제공 목적이에요. 투자 판단과 책임은 전적으로 본인에게 있어요.
+  </div>
+</div>
+
+<div class="footer-cta">
+  🔥 더 궁금한 점은 댓글이나 DM으로 편하게 물어봐주세요!
+</div>
+
+</div>
+</body>
+</html>

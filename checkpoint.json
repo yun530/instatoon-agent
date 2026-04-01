@@ -1,0 +1,70 @@
+{
+    "last_updated": "2026-03-19T00:00:00.000000",
+    "status": "completed",
+    "last_episode": 4,
+    "episodes": [
+        {
+            "ep": 1,
+            "topic": "네 마녀의 날",
+            "title": "네 마녀의 날 — 주식이 왜 요동칠까? 🧙‍♀️",
+            "category": "Economy / Basic",
+            "description": "쿼드러플 위칭 데이, 선물·옵션 동시 만기일에 주가가 흔들리는 이유. 이 날을 알면 공포에 팔지 않을 수 있어요.",
+            "source": "https://www.youtube.com/watch?v=FCXEJoxyfck",
+            "source_name": "YouTube",
+            "date": "2026-03-12",
+            "published": false,
+            "script_md": "/Users/yun-w/인스타툰/instatoon-agent/output/scripts/20260312_ep1.md",
+            "script_html": "/Users/yun-w/인스타툰/instatoon-agent/output/scripts/20260312_ep1.html",
+            "deep_dive_md": "/Users/yun-w/인스타툰/instatoon-agent/output/deep_dives/20260312_ep1_detail.md",
+            "deep_dive_html": "/Users/yun-w/인스타툰/instatoon-agent/output/deep_dives/20260312_ep1_detail.html",
+            "site_html": "/Users/yun-w/인스타툰/instatoon-agent/output/site/ep1.html"
+        },
+        {
+            "ep": 2,
+            "topic": "한국 주식, 지금 들어가도 될까요?",
+            "title": "한국 주식, 지금 들어가도 될까요? 🇰🇷",
+            "category": "Insight / Market",
+            "description": "2개월 +50% 뒤 하루 -12% 폭락. 범인은 한국 경제가 아니었어요. 숫자로 읽으면 공포 대신 기회가 보입니다.",
+            "source": "https://n.news.naver.com/article/050/0000103494",
+            "source_name": "네이버 뉴스",
+            "date": "2026-03-13",
+            "published": false,
+            "script_md": "/Users/yun-w/인스타툰/instatoon-agent/output/scripts/20260313_ep2.md",
+            "deep_dive_md": "/Users/yun-w/인스타툰/instatoon-agent/output/deep_dives/20260313_ep2_detail.md",
+            "deep_dive_html": "/Users/yun-w/인스타툰/instatoon-agent/output/deep_dives/20260313_ep2_detail.html",
+            "site_html": "/Users/yun-w/인스타툰/instatoon-agent/output/site/ep2.html"
+        },
+        {
+            "ep": 3,
+            "topic": "반도체 다음은 이제 전력 인프라입니다",
+            "title": "반도체 다음은 이제 전력 인프라입니다 ⚡",
+            "category": "Deep Dive / AI",
+            "description": "AI 데이터센터가 폭발적으로 늘면서 전기가 새로운 병목이 됐어요. 칩을 넘어 전력 인프라가 다음 투자 테마로 떠오른 이유를 숫자로 파헤칩니다.",
+            "source": "https://www.youtube.com/watch?v=jF12ncfuQzQ",
+            "source_name": "Money Comics",
+            "date": "2026-03-19",
+            "published": true,
+            "script_md": "/Users/yun-w/인스타툰/instatoon-agent/output/scripts/20260319_ep3.md",
+            "script_html": "/Users/yun-w/인스타툰/instatoon-agent/output/scripts/20260319_ep3.html",
+            "deep_dive_md": "/Users/yun-w/인스타툰/instatoon-agent/output/deep_dives/20260319_ep3_detail.md",
+            "deep_dive_html": "/Users/yun-w/인스타툰/instatoon-agent/output/deep_dives/20260319_ep3_detail.html",
+            "site_html": "/Users/yun-w/인스타툰/instatoon-agent/output/site/ep3.html"
+        },
+        {
+            "ep": 4,
+            "topic": "ETF, 4가지만 알면 전문가입니다",
+            "title": "ETF, 4가지만 알면 전문가입니다 📊",
+            "category": "Deep Dive / Finance",
+            "description": "펀드보다 싸고 주식보다 쉬운 ETF. 거래량·총보수·괴리율·운용사 4가지 체크리스트와 레버리지·인버스·환헤지까지 한 번에 정리합니다.",
+            "source": "https://www.youtube.com/watch?v=MGVRipi_ox0",
+            "source_name": "이효석아카데미",
+            "date": "2026-03-19",
+            "published": false,
+            "script_md": "/Users/yun-w/인스타툰/instatoon-agent/output/scripts/20260319_ep4.md",
+            "script_html": "/Users/yun-w/인스타툰/instatoon-agent/output/scripts/20260319_ep4.html",
+            "deep_dive_md": "/Users/yun-w/인스타툰/instatoon-agent/output/deep_dives/20260319_ep4_detail.md",
+            "deep_dive_html": "/Users/yun-w/인스타툰/instatoon-agent/output/deep_dives/20260319_ep4_detail.html",
+            "site_html": "/Users/yun-w/인스타툰/instatoon-agent/output/site/ep4.html"
+        }
+    ]
+}

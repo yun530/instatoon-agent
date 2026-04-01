@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>반도체 다음은 이제 전력 인프라입니다 ⚡</title>
+<style>
+  :root {
+    --accent: #4A90D9;
+    --bg: #f9f9fb;
+    --surface: #ffffff;
+    --border: #e5e7eb;
+    --text: #1a1a2e;
+    --muted: #6b7280;
+    --radius: 12px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.75;
+    padding: 24px 16px 60px;
+  }
+  .container { max-width: 780px; margin: 0 auto; }
+
+  .page-header {
+    background: var(--accent);
+    color: white;
+    border-radius: var(--radius);
+    padding: 28px 32px;
+    margin-bottom: 32px;
+  }
+  .page-header h1 { font-size: 1.5rem; font-weight: 700; margin-bottom: 6px; }
+  .page-header .meta { font-size: 0.85rem; opacity: 0.85; }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 24px 28px;
+    margin-bottom: 20px;
+  }
+
+  h2 { font-size: 1.25rem; margin: 24px 0 10px; color: var(--text); border-left: 4px solid var(--accent); padding-left: 10px; }
+  h4 { font-size: 0.85rem; margin: 14px 0 6px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+  p { margin-bottom: 10px; }
+  strong { color: var(--accent); }
+
+  table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 0.92rem; }
+  th { background: var(--accent); color: white; padding: 9px 12px; text-align: left; }
+  td { padding: 8px 12px; border-bottom: 1px solid var(--border); }
+  tr:last-child td { border-bottom: none; }
+  tr:nth-child(even) td { background: #f5f7ff; }
+
+  ul { padding-left: 20px; margin-bottom: 10px; }
+  li { margin-bottom: 5px; }
+
+  blockquote {
+    border-left: 4px solid var(--accent);
+    background: #f0f6ff;
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin: 10px 0;
+    font-weight: 600;
+    font-size: 1rem;
+  }
+
+  .data-box {
+    background: #fffbeb;
+    border: 1px solid #fde68a;
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin: 10px 0;
+    font-size: 0.9rem;
+  }
+  .data-box .label { font-size: 0.75rem; font-weight: 700; color: #92400e; text-transform: uppercase; margin-bottom: 6px; }
+
+  .cut-card {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    margin-bottom: 16px;
+    overflow: hidden;
+  }
+  .cut-header {
+    background: var(--accent);
+    color: white;
+    padding: 8px 16px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .cut-body { padding: 16px 20px; }
+  .cut-body h4 { color: var(--muted); margin-top: 10px; }
+
+  .emotion {
+    display: inline-block;
+    background: #fef9c3;
+    color: #92400e;
+    border-radius: 6px;
+    padding: 2px 8px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    margin-left: 6px;
+  }
+
+  .hashtags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+  .hashtag {
+    background: #eff6ff;
+    color: var(--accent);
+    border: 1px solid #bfdbfe;
+    border-radius: 20px;
+    padding: 3px 12px;
+    font-size: 0.82rem;
+    font-weight: 600;
+  }
+
+  .badge-reach {
+    display: inline-block;
+    background: #dcfce7;
+    color: #166534;
+    border-radius: 6px;
+    padding: 2px 8px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    margin-left: 8px;
+  }
+
+  .fact-chip {
+    display: inline-block;
+    background: #e0f2fe;
+    color: #0369a1;
+    border-radius: 4px;
+    padding: 2px 8px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    margin: 2px 2px 2px 0;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="page-header">
+  <div class="meta">EP.3 · 20260319 · 인스타툰 스크립트</div>
+  <h1>반도체 다음은 이제 전력 인프라입니다 ⚡</h1>
+  <div class="meta">AI가 전기를 먹고 자란다. 진짜 돈은 칩이 아니라 전선에서 난다.</div>
+</div>
+
+<div class="card">
+  <h2>타깃 독자</h2>
+  <p>\"엔비디아 놓쳤는데 다음 테마는 뭐야?\" 고민 중인 20-30대 투자자</p>
+  <p style="color:var(--muted);font-size:.88rem">공포: 또 늦은 건 아닐까? → 희망: 아직 본격 시작도 안 했어요.</p>
+</div>
+
+<div class="card">
+  <h2>핵심 팩트 요약 (컷 작성 참고용)</h2>
+  <table>
+    <thead><tr><th>지표</th><th>수치</th><th>출처 / 비고</th></tr></thead>
+    <tbody>
+      <tr><td>AI 데이터센터 전력 소비</td><td><strong>일반 서버 대비 10배+</strong></td><td>업계 공통 추정</td></tr>
+      <tr><td>xAI 콜로서스 1개동 전력</td><td><strong>300MW</strong> (= 25만 가구 분)</td><td>Elon Musk 발표</td></tr>
+      <tr><td>미국 전력망 노후화</td><td>70% 이상 <strong>25년 초과</strong></td><td>미국 에너지부</td></tr>
+      <tr><td>글로벌 전력망 투자</td><td>2025년 <strong>4,000억 달러</strong> (사상 최초)</td><td>IEA</td></tr>
+      <tr><td>데이터센터 전력 수요</td><td>2030년까지 <strong>4배</strong> 증가 예상</td><td>골드만삭스</td></tr>
+      <tr><td>변압기 시장 규모</td><td>2022년 216억 달러 → 2032년 <strong>450억 달러</strong></td><td>시장조사</td></tr>
+      <tr><td>빅테크 2026 자본지출 합계</td><td>구글 1,850억 + 아마존 2,000억 + MS 1,400억 = <strong>약 5,250억 달러</strong></td><td>각사 공시</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="card">
+  <h2>이모션 맵</h2>
+  <table>
+    <thead><tr><th>컷</th><th>감정</th><th>표현</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>[흥분]</td><td>안경알 반짝, 뉴스 보며 눈 커짐</td></tr>
+      <tr><td>2</td><td>[동공지진]</td><td>안경 흔들, 입 벌림, 전력 그래프 폭발</td></tr>
+      <tr><td>3</td><td>[절망]</td><td>갈고리 눈, 땀방울 4개, 전선 앞에서 멘붕</td></tr>
+      <tr><td>4</td><td>[유레카]</td><td>탐정 포즈, 돋보기, \"찾았다!\" 표정</td></tr>
+      <tr><td>5</td><td>[당황→이해]</td><td>도표 앞에서 머리 긁적 → 손가락 \"아!\" 전환</td></tr>
+      <tr><td>6</td><td>[국뽕+흥분]</td><td>주먹 불끈, 태극기 작게, \"국내에도 있다!\"</td></tr>
+      <tr><td>7</td><td>[흥분]</td><td>돋보기로 숫자 확인, 눈 반짝 \"오!!\"</td></tr>
+      <tr><td>8</td><td>[글로벌 흥분]</td><td>세계 지도 가리키며 엄지 척</td></tr>
+      <tr><td>9</td><td>[결심]</td><td>체크리스트 완성 포즈, 환한 미소</td></tr>
+      <tr><td>10</td><td>[결심]</td><td>노트에 메모, 불꽃 배경, 차분한 눈빛</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2>컷별 스크립트</h2>
+
+<div class="cut-card">
+  <div class="cut-header">✂️ CUT 1 <span class="emotion">흥분</span></div>
+  <div class="cut-body">
+    <h4>장면 설명</h4>
+    <p>파란 안경이 핸드폰으로 주식 뉴스를 보다 눈이 반짝. 화면에 "엔비디아 +300%", 옆에 "다음은?" 물음표가 크게. 배경에 반도체 칩 실루엣들.</p>
+    <h4>대사 / 내레이션</h4>
+    <blockquote>"엔비디아 놓쳤죠? 😅<br>근데 다음 테마, 이미 시작됐어요."</blockquote>
+    <h4>연출 포인트</h4>
+    <ul>
+      <li>핸드폰 화면에 엔비디아 로고 + 우상향 그래프 (단순화)</li>
+      <li>파란 안경 눈 크게, 안경알 별빛 반짝 효과</li>
+      <li>화면 구석에 번개 이모지 ⚡ 작게 배치 (복선)</li>
+      <li>"엔비디아 +300%" 수치를 실제로 표기해서 공감 유도</li>
+    </ul>
+    <div class="data-box"><div class="label">작가 메모</div>독자가 이미 "아 나도 그거 놓쳤는데..." 하고 공감하는 컷. 자책보다 희망으로 자연스럽게 넘어가는 게 포인트.</div>
+  </div>
+</div>
+
+<div class="cut-card">
+  <div class="cut-header">✂️ CUT 2 <span class="emotion">동공지진</span></div>
+  <div class="cut-body">
+    <h4>장면 설명</h4>
+    <p>거대한 AI 데이터센터 건물. 창문에서 번개 이모지들이 폭발하듯 쏟아짐. 파란 안경이 그 앞에서 입을 벌리고 서 있음. 건물 옆에 작은 비교 도표.</p>
+    <h4>대사 / 내레이션</h4>
+    <blockquote>"AI 데이터센터 1개 = 25만 가구 전기 😱<br>일반 서버의 10배를 먹어요"</blockquote>
+    <h4>연출 포인트</h4>
+    <ul>
+      <li>건물 크기 과장 (초고층), 창문에서 ⚡ 이모지 다수 방출 연출</li>
+      <li>파란 안경: 동공지진 (안경 흔들림 효과, 땀 2방울)</li>
+      <li>작은 비교 도표: 일반 서버 🔌×1 vs AI 서버 ⚡×10</li>
+      <li>말풍선 안에 "xAI 콜로서스 = 300MW" 작은 주석 추가 가능</li>
+    </ul>
+    <div class="data-box"><div class="label">팩트 체크</div>xAI 콜로서스 데이터센터 1개동 전력 소비 = 300MW = 약 25만 가구 사용량. 빅테크 2026년 AI 인프라 자본지출 합계 약 5,250억 달러.</div>
+  </div>
+</div>
+
+<div class="cut-card">
+  <div class="cut-header">✂️ CUT 3 <span class="emotion">절망</span></div>
+  <div class="cut-body">
+    <h4>장면 설명</h4>
+    <p>파란 안경이 끊어진 전선 앞에서 패닉. 전선에 "전력 부족 ⚠️" 경고 표지판. 배경은 어두운 데이터센터 (정전 느낌). 엔비디아 칩 이미지 옆에 빨간 X.</p>
+    <h4>대사 / 내레이션</h4>
+    <blockquote>"칩은 만들었는데...<br>꽂을 전기가 없어요 😭<br><br>미국 전력망, 70%가 25년 넘은 노후 설비예요"</blockquote>
+    <h4>연출 포인트</h4>
+    <ul>
+      <li>파란 안경 갈고리 눈, 땀 4방울, 두 손 들고 패닉 포즈</li>
+      <li>경고 표지판 크게: "⚠️ 전력 부족 · 접속 불가"</li>
+      <li>오른쪽 하단 작은 그래프: 전력 수요 📈 vs 공급 📉 교차</li>
+      <li>"2030년 전력 수요 4배" 텍스트 작게 삽입</li>
+    </ul>
+    <div class="data-box"><div class="label">팩트 체크</div>미국 에너지부 기준, 미국 전력망의 70% 이상이 설치 후 25년이 넘은 노후 설비. 새 데이터센터를 지어도 전력 연결 대기가 수년 씩 밀리는 사례 실제 발생 중.</div>
+  </div>
+</div>
+
+<div class="cut-card">
+  <div class="cut-header">✂️ CUT 4 <span class="emotion">유레카</span></div>
+  <div class="cut-body">
+    <h4>장면 설명</h4>
+    <p>파란 안경이 탐정 코트를 입고 돋보기를 들며 "찾았다!" 포즈. 화살표가 전력 인프라 기업들을 가리킴. 배경에 반짝이는 빛 효과 (유레카 순간).</p>
+    <h4>대사 / 내레이션</h4>
+    <blockquote>"그래서 지금 돈이 몰리는 곳은? 👀<br>전력 인프라 기업들이에요!<br><br>글로벌 전력망 투자 2025년 4,000억 달러 돌파 (사상 최초)"</blockquote>
+    <h4>연출 포인트</h4>
+    <ul>
+      <li>탐정 코트 + 돋보기 (귀엽고 과장되게)</li>
+      <li>화살표: AI 데이터센터 → 발전·변압기·배선 기업들</li>
+      <li>배경에 번쩍이는 빛 (유레카 연출)</li>
+      <li>"$4,000억" 숫자를 굵고 크게 강조</li>
+    </ul>
+    <div class="data-box"><div class="label">팩트 체크</div>IEA(국제에너지기구) 기준, 글로벌 전력망 투자 2025년 처음으로 4,000억 달러 돌파. 이 중 AI 데이터센터 관련 수요가 급증의 핵심 원인.</div>
+  </div>
+</div>
+
+<div class="cut-card">
+  <div class="cut-header">✂️ CUT 5 <span class="emotion">당황 → 이해</span></div>
+  <div class="cut-body">
+    <h4>장면 설명</h4>
+    <p>파란 안경 옆에 전력 인프라 4단계 도표. 가로로 "발전 → 송전 → 변전 → 배전" 4칸, 각 칸 아래 달러 표시 💰. 파란 안경이 처음엔 머리 긁적 → 손가락 "아!" 포즈.</p>
+    <h4>대사 / 내레이션</h4>
+    <blockquote>"전기는 만들어서 바로 못 써요.<br>4단계를 거쳐야 해요.<br><br>만들고 · 보내고 · 바꾸고 · 나누고<br>4단계 다 돈이 돼요 💰"</blockquote>
+    <h4>연출 포인트</h4>
+    <ul>
+      <li>4칸 도표 (가로 화살표 연결): 발전⚡ → 송전🗼 → 변전🔲 → 배전🏭</li>
+      <li>각 칸 아래 💰 아이콘 (모두 수혜 포인트임을 강조)</li>
+      <li>변전·변압기 칸만 살짝 빨간 테두리 강조 (핵심 섹터)</li>
+      <li>"변압기 시장: 2022년 216억 → 2032년 450억 달러" 작은 주석</li>
+    </ul>
+    <div class="data-box"><div class="label">핵심 포인트</div>변압기 시장이 특히 핫함. 납기가 2~3년씩 밀릴 정도로 주문 폭주 중. 2022년 216억 달러 → 2032년 450억 달러로 10년간 2배 성장 전망.</div>
+  </div>
+</div>
+
+<div class="cut-card">
+  <div class="cut-header">✂️ CUT 6 <span class="emotion">국뽕+흥분</span></div>
+  <div class="cut-body">
+    <h4>장면 설명</h4>
+    <p>파란 안경이 주먹을 불끈 쥐며 "국내에도 있다!" 포즈. 두산에너빌리티 가스터빈 이미지 + 미국 지도에 화살표. "역대 최대 수주" 스탬프.</p>
+    <h4>대사 / 내레이션</h4>
+    <blockquote>"두산에너빌리티 💪<br>미국에 가스터빈 12기 수주!<br><br>AI 데이터센터 복합발전 수요에<br>직접 수혜 받는 국내 기업이에요"</blockquote>
+    <h4>연출 포인트</h4>
+    <ul>
+      <li>한국 → 미국 방향 화살표 (지도 위)</li>
+      <li>터빈 그림 × 12개 (귀엽게 단순화, 줄지어 배치)</li>
+      <li>파란 안경 "국뽕" 느낌으로 주먹 불끈, 눈에서 빛 쏨</li>
+      <li>"역대 최대 수주" 빨간 스탬프 효과 오른쪽 상단</li>
+      <li>작은 정보: 종목코드 034020 (투자 참고용)</li>
+    </ul>
+    <div class="data-box"><div class="label">팩트 체크</div>두산에너빌리티(034020): 미국 가스터빈 7기 + 스팀터빈 2기 수주 후 최종 12기로 확대. AI 데이터센터용 복합발전 수요에 직접 연결됨.</div>
+  </div>
+</div>
+
+<div class="cut-card">
+  <div class="cut-header">✂️ CUT 7 <span class="emotion">흥분</span></div>
+  <div class="cut-body">
+    <h4>장면 설명</h4>
+    <p>파란 안경이 돋보기로 숫자를 들여다봄. LS일렉트릭 변압기 이미지 + "1,100억 원" 숫자 크게. "오!!" 말풍선. 데이터센터 실루엣 배경.</p>
+    <h4>대사 / 내레이션</h4>
+    <blockquote>"LS일렉트릭 🔌<br>북미 데이터센터에 변압기 1,100억 납품!<br><br>2025년 매출 4조 9,622억 원<br>역대 최대 실적이에요"</blockquote>
+    <h4>연출 포인트</h4>
+    <ul>
+      <li>변압기 그림: 박스 + 전선 연결 형태로 단순화</li>
+      <li>"1,100억 원" + "4조 9,622억 원" 두 숫자 모두 강조</li>
+      <li>파란 안경 눈 반짝 + "오!!" 크고 굵은 말풍선</li>
+      <li>데이터센터 실루엣 배경 (작게)</li>
+      <li>작은 정보: 종목코드 010120</li>
+    </ul>
+    <div class="data-box"><div class="label">팩트 체크</div>LS일렉트릭(010120): 북미 AI 데이터센터에 변압기 1,100억 원 수주. 2025년 매출 4조 9,622억 원(역대 최대), 영업이익 4,269억 원.</div>
+  </div>
+</div>
+
+<div class="cut-card">
+  <div class="cut-header">✂️ CUT 8 <span class="emotion">글로벌 흥분</span></div>
+  <div class="cut-body">
+    <h4>장면 설명</h4>
+    <p>파란 안경이 세계 지도를 가리키며 엄지 척. 지도 위에 GE Vernova, Vertiv 핀 표시. 각 기업 옆에 성장률 수치.</p>
+    <h4>대사 / 내레이션</h4>
+    <blockquote>"해외도 주목! 🌍<br><br>GE Vernova — 전기화 부문 +44%<br>Vertiv — 매출 +35%, 수주잔액 85억 달러<br><br>전력 슈퍼사이클, 지금 한가운데예요"</blockquote>
+    <h4>연출 포인트</h4>
+    <ul>
+      <li>세계 지도 위에 미국 중심으로 핀 2개 꽂기</li>
+      <li>GE Vernova: 가스터빈 + 재생에너지 아이콘, "+44%" 뱃지</li>
+      <li>Vertiv: 데이터센터 전력관리 아이콘, "+35%" 뱃지</li>
+      <li>"전력 슈퍼사이클" 텍스트 굵게 강조</li>
+      <li>2026년 GE Vernova 매출 전망 "440~450억 달러" 작은 주석</li>
+    </ul>
+    <div class="data-box"><div class="label">팩트 체크</div>GE Vernova(NYSE: GEV): 2026년 매출 전망 440~450억 달러(+17%), 전기화 부문 +44%. Vertiv(NYSE: VRT): 2025년 Q2 순매출 26.4억 달러(+35%), 수주잔액 85억 달러(+21%).</div>
+  </div>
+</div>
+
+<div class="cut-card">
+  <div class="cut-header">✂️ CUT 9 <span class="emotion">결심</span> <span class="badge-reach">💾 저장 유도</span></div>
+  <div class="cut-body">
+    <h4>장면 설명</h4>
+    <p>파란 안경이 체크리스트를 들고 환하게 웃음. 노트 형태로 오늘의 핵심 3줄 정리. "이거 저장해요!" 손가락 포인트.</p>
+    <h4>대사 / 내레이션</h4>
+    <blockquote>"오늘의 핵심 정리 ✅<br><br>① AI = 전기 먹는 괴물 (일반 서버 10배)<br>② 전력 인프라 4단계 전부 기회<br>③ 국내: 두산에너빌리티·LS일렉트릭<br>   해외: GE Vernova·Vertiv<br><br>변압기 납기 2~3년 밀릴 정도로 주문 폭주 중이에요"</blockquote>
+    <h4>연출 포인트</h4>
+    <ul>
+      <li>노트 스타일로 3줄+기업 정리, 체크박스 ✅ 표시</li>
+      <li>파란 안경 옆에서 "이거 저장해요!" 손가락 포인트</li>
+      <li>정보 밀도 최고 — 저장 유도 핵심 컷</li>
+      <li>살짝 Stealth: "한 줄 추가: 고정 지출 줄이는 것도 재테크예요 😉"</li>
+    </ul>
+  </div>
+</div>
+
+<div class="cut-card">
+  <div class="cut-header">✂️ CUT 10 <span class="emotion">결심</span> <span class="badge-reach">💬 댓글 유도</span></div>
+  <div class="cut-body">
+    <h4>장면 설명</h4>
+    <p>파란 안경이 노트에 메모하며 차분하게 앉아있음. 불꽃 배경. 노트에 "전력 인프라 / 장기 테마" 클로즈업.</p>
+    <h4>대사 / 내레이션</h4>
+    <blockquote>"반도체 놓쳐도 괜찮아요.<br>전력 인프라, 아직 본격 시작도 안 했어요 ⚡<br><br>2030년까지 전력 수요 4배 — 골드만삭스<br><br>여러분은 어떤 전력주 보고 있나요? 👇"</blockquote>
+    <h4>연출 포인트</h4>
+    <ul>
+      <li>불꽃 배경 (결심 감정, 따뜻한 느낌)</li>
+      <li>노트에 "전력 인프라 / 장기 테마 / 2030" 메모 클로즈업</li>
+      <li>"골드만삭스" 출처 작게 표기 (신뢰도 UP)</li>
+      <li>마지막 한 줄: "다음 편도 기대해 주세요 👋"</li>
+      <li>댓글 유도: "여러분은 어떤 전력주 보고 있나요?" → 참여 유도</li>
+    </ul>
+  </div>
+</div>
+
+<div class="card">
+  <h2>추천 해시태그</h2>
+  <div class="hashtags">
+    <span class="hashtag">#전력인프라</span>
+    <span class="hashtag">#재테크</span>
+    <span class="hashtag">#주식공부</span>
+    <span class="hashtag">#두산에너빌리티</span>
+    <span class="hashtag">#LS일렉트릭</span>
+    <span class="hashtag">#GEVernova</span>
+    <span class="hashtag">#Vertiv</span>
+    <span class="hashtag">#AI투자</span>
+    <span class="hashtag">#사회초년생재테크</span>
+    <span class="hashtag">#인스타툰</span>
+    <span class="hashtag">#전력슈퍼사이클</span>
+    <span class="hashtag">#변압기</span>
+  </div>
+</div>
+
+</div>
+</body>
+</html>

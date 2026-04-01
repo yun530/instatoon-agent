@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>인스타툰 EP.2 프리뷰 - 한국 주식, 지금 들어가도 될까요?</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Noto+Sans+KR:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1A2B3C;
+            --accent: #E63946;
+            --bg: #F8F9FA;
+            --white: #FFFFFF;
+            --text: #333333;
+            --gray: #6C757D;
+            --shadow: 0 10px 30px rgba(0,0,0,0.08);
+            --radius: 16px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', 'Noto Sans KR', sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .ep-badge {
+            background-color: var(--primary);
+            color: white;
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 700;
+            display: inline-block;
+            margin-bottom: 16px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 900;
+            color: var(--primary);
+            margin-bottom: 24px;
+            letter-spacing: -0.02em;
+        }
+
+        .cover-img {
+            width: 100%;
+            height: 400px;
+            border-radius: var(--radius);
+            object-fit: cover;
+            box-shadow: var(--shadow);
+            margin-bottom: 40px;
+            background: #eee;
+        }
+
+        .intro {
+            font-size: 1.2rem;
+            color: var(--gray);
+            margin-bottom: 60px;
+            text-align: center;
+        }
+
+        /* Timeline/Cut Layout */
+        .cut-list {
+            position: relative;
+        }
+
+        .cut-card {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: var(--shadow);
+            border: 1px solid rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .cut-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .cut-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            border-bottom: 2px solid var(--bg);
+            padding-bottom: 15px;
+        }
+
+        .cut-number {
+            font-weight: 900;
+            font-size: 1.4rem;
+            color: var(--primary);
+        }
+
+        .emotion-badge {
+            padding: 4px 12px;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            font-weight: 700;
+        }
+
+        .emotion-흥분 { background: #E1F5FE; color: #0288D1; }
+        .emotion-절망 { background: #FFEBEE; color: #C62828; }
+        .emotion-당황 { background: #FFF3E0; color: #EF6C00; }
+        .emotion-결심 { background: #E8F5E9; color: #2E7D32; }
+        .emotion-행복 { background: #F3E5F5; color: #7B1FA2; }
+
+        .cut-body {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        @media (max-width: 600px) {
+            .cut-body { grid-template-columns: 1fr; }
+        }
+
+        .section-title {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--gray);
+            margin-bottom: 8px;
+            font-weight: 700;
+        }
+
+        .description {
+            font-weight: 500;
+            color: #444;
+        }
+
+        .script-box {
+            background: var(--bg);
+            padding: 15px;
+            border-radius: 12px;
+            border-left: 4px solid var(--primary);
+            font-style: italic;
+        }
+
+        .points-list {
+            margin-top: 15px;
+            list-style: none;
+        }
+
+        .points-list li {
+            font-size: 0.9rem;
+            color: var(--gray);
+            margin-bottom: 5px;
+            padding-left: 15px;
+            position: relative;
+        }
+
+        .points-list li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: var(--primary);
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 80px;
+            padding: 40px;
+            background: var(--primary);
+            color: white;
+            border-radius: var(--radius);
+        }
+
+        .footer h2 { margin-bottom: 20px; }
+        .hashtag { color: #A0C4FF; font-family: monospace; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <span class="ep-badge">EPISODE 02</span>
+            <h1>한국 주식, 지금 들어가도 될까요? 🇰🇷</h1>
+            <img src="../scripts/korean_stock_crash_illustration_1773369334624.png" alt="Cover Image" class="cover-img">
+            <p class="intro">폭락의 이유를 알면 공포가 아니라 기회로 보인다. 단, 분할매수로.</p>
+        </header>
+
+        <div class="cut-list">
+            <!-- CUT 1 -->
+            <div class="cut-card">
+                <div class="cut-header">
+                    <span class="cut-number">CUT 1</span>
+                    <span class="emotion-badge emotion-흥분">흥분</span>
+                </div>
+                <div class="cut-body">
+                    <div>
+                        <p class="section-title">장면 설명</p>
+                        <p class="description">파란 안경이 핸드폰으로 코스피 뉴스를 보며 눈이 반짝거림. 화면에 "+50%" 그래프가 우상향으로 솟구쳐 있음.</p>
+                    </div>
+                    <div>
+                        <p class="section-title">대사 / 내레이션</p>
+                        <div class="script-box">
+                            "1월~2월 코스피 +50%... 😳"<br>
+                            "나도 들어갈까?!"
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CUT 2 -->
+            <div class="cut-card">
+                <div class="cut-header">
+                    <span class="cut-number">CUT 2</span>
+                    <span class="emotion-badge emotion-절망">절망</span>
+                </div>
+                <div class="cut-body">
+                    <div>
+                        <p class="section-title">장면 설명</p>
+                        <p class="description">고민하던 파란 안경, 다음 날 핸드폰을 보다 충격받음. 화면에 빨간 그래프가 절벽처럼 수직 낙하.</p>
+                    </div>
+                    <div>
+                        <p class="section-title">대사 / 내레이션</p>
+                        <div class="script-box">
+                            "...그 다음날 -12% 😱"<br>
+                            "(하루 만에)"
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CUT 3 -->
+            <div class="cut-card">
+                <div class="cut-header">
+                    <span class="cut-number">CUT 3</span>
+                    <span class="emotion-badge emotion-당황">당황</span>
+                </div>
+                <div class="cut-body">
+                    <div>
+                        <p class="section-title">장면 설명</p>
+                        <p class="description">뉴스에서 "서킷브레이커 발동"이라는 문구를 보고 파란 안경 패닉.</p>
+                    </div>
+                    <div>
+                        <p class="section-title">대사 / 내레이션</p>
+                        <div class="script-box">
+                            "서킷브레이커 발동?! 🚨"<br>
+                            "거래가... 강제로 멈춰요?"
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CUT 4 -->
+            <div class="cut-card">
+                <div class="cut-header">
+                    <span class="cut-number">CUT 4</span>
+                    <span class="emotion-badge emotion-흥분">흥분</span>
+                </div>
+                <div class="cut-body">
+                    <div>
+                        <p class="section-title">장면 설명</p>
+                        <p class="description">파란 안경이 돋보기를 들고 "범인을 찾았다!" 탐정 포즈.</p>
+                    </div>
+                    <div>
+                        <p class="section-title">대사 / 내레이션</p>
+                        <div class="script-box">
+                            "근데 범인이 한국 경제가 아니었어요 👀"<br>
+                            "미국 CME 증거금 제도 변경!"
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CUT 5 -->
+            <div class="cut-card">
+                <div class="cut-header">
+                    <span class="cut-number">CUT 5</span>
+                    <span class="emotion-badge emotion-당황">당황</span>
+                </div>
+                <div class="cut-body">
+                    <div>
+                        <p class="section-title">장면 설명</p>
+                        <p class="description">거대한 외국인 투자자가 한국 주식을 대량으로 팔고, 작은 파란 안경이 두 팔 벌려 받아내고 있음.</p>
+                    </div>
+                    <div>
+                        <p class="section-title">대사 / 내레이션</p>
+                        <div class="script-box">
+                            "외국인 -3조 팔고 나갔는데..."<br>
+                            "개인이 +4조 사들였어요 😤"
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CUT 6 -->
+            <div class="cut-card">
+                <div class="cut-header">
+                    <span class="cut-number">CUT 6</span>
+                    <span class="emotion-badge emotion-흥분">흥분</span>
+                </div>
+                <div class="cut-body">
+                    <div>
+                        <p class="section-title">장면 설명</p>
+                        <p class="description">파란 안경이 돋보기로 숫자를 들여다보며 눈이 반짝. 화면에 "PBR 0.9배 / PER 8.06배" 수치 강조.</p>
+                    </div>
+                    <div>
+                        <p class="section-title">대사 / 내레이션</p>
+                        <div class="script-box">
+                            "저점 PER 8.06배 = 2008년 금융위기 수준 💡"<br>
+                            "그만큼 싸다는 뜻이에요"
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CUT 7 -->
+            <div class="cut-card">
+                <div class="cut-header">
+                    <span class="cut-number">CUT 7</span>
+                    <span class="emotion-badge emotion-결심">결심</span>
+                </div>
+                <div class="cut-body">
+                    <div>
+                        <p class="section-title">장면 설명</p>
+                        <p class="description">파란 안경이 작은 바구니에 주식을 조금씩 나눠서 담는 포즈. 바구니 3개가 나란히: "이번 달 / 다음 달 / 그 다음 달"</p>
+                    </div>
+                    <div>
+                        <p class="section-title">대사 / 내레이션</p>
+                        <div class="script-box">
+                            "전부 한 번에 넣으면 안 돼요 ❌"<br>
+                            "분할매수로 리스크 나누기!"
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CUT 8 -->
+            <div class="cut-card">
+                <div class="cut-header">
+                    <span class="cut-number">CUT 8</span>
+                    <span class="emotion-badge emotion-행복">행복</span>
+                </div>
+                <div class="cut-body">
+                    <div>
+                        <p class="section-title">장면 설명</p>
+                        <p class="description">파란 안경이 체크리스트를 들고 환하게 웃음.</p>
+                    </div>
+                    <div>
+                        <p class="section-title">대사 / 내레이션</p>
+                        <div class="script-box">
+                            "오늘의 핵심 정리 ✅"<br>
+                            "① 폭락 원인 = 외국인 증거금 이슈"<br>
+                            "② 개인 4조 순매수로 버팀"<br>
+                            "③ PER 8배대 = 역사적 저평가"
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CUT 9 -->
+            <div class="cut-card">
+                <div class="cut-header">
+                    <span class="cut-number">CUT 9</span>
+                    <span class="emotion-badge emotion-당황">당황</span>
+                </div>
+                <div class="cut-body">
+                    <div>
+                        <p class="section-title">장면 설명</p>
+                        <p class="description">파란 안경이 독자를 향해 직접 말을 거는 포즈. 말풍선에 "그래서 지금 사야 해요?"</p>
+                    </div>
+                    <div>
+                        <p class="section-title">대사 / 내레이션</p>
+                        <div class="script-box">
+                            "그래서 지금 들어가도 될까요? 🤔"<br>
+                            "...여러분은 어떻게 하셨나요?"
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CUT 10 -->
+            <div class="cut-card">
+                <div class="cut-header">
+                    <span class="cut-number">CUT 10</span>
+                    <span class="emotion-badge emotion-결심">결심</span>
+                </div>
+                <div class="cut-body">
+                    <div>
+                        <p class="section-title">장면 설명</p>
+                        <p class="description">파란 안경이 노트에 메모하며 차분하게 앉아있는 결심 포즈. 불꽃 배경.</p>
+                    </div>
+                    <div>
+                        <p class="section-title">대사 / 내레이션</p>
+                        <div class="script-box">
+                            "공포는 지나갔을 수도, 아직일 수도 있어요."<br>
+                            "아는 만큼 덜 흔들려요 💪"
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <h2>Ready to Publish?</h2>
+            <p class="hashtag">#코스피 #한국주식 #주식폭락 #서킷브레이커 #코리아디스카운트 #재테크 #주식초보 #분할매수 #사회초년생재테크 #인스타툰</p>
+        </div>
+    </div>
+</body>
+</html>
